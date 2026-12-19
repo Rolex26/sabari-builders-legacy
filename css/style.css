@@ -1,0 +1,645 @@
+.myrows{
+  border: 3px solid green;
+  padding: 5px;
+}
+.mycols{
+  border: 3px solid red;
+}
+.mycontainer{
+  background-color: aqua;
+}
+#topHeader{
+  border-bottom: 1px solid #ebebeb;
+}
+#topHeader a{
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.89rem;
+}
+.container-fluid{
+  padding-left: 0;
+  padding-right: 0;
+}
+nav ul li a{
+	font-size: 1.1rem;
+	font-weight: 600;
+}
+
+/* START : FOOTER */
+.full-footer{
+  background-color: #34495e; 
+  
+}
+.top-footer p{
+  color:white;
+}
+.top-footer a{
+  color:white;
+  font-weight: 600;
+}
+.top-footer h3{
+  color:white;
+}
+.bottom-footer{
+  background-color: #142230;
+}
+.bottom-footer p{
+  color: white;
+}
+.container-fluid {
+  width: 100%;
+  height: 100%;
+  --s: 200px; /* control the size */
+  --c1: #1d1d1d;
+  --c2: #4e4f51;
+  --c3: #3c3c3c;
+
+  background: repeating-conic-gradient(
+        from 30deg,
+        #0000 0 120deg,
+        var(--c3) 0 180deg
+      )
+      calc(0.5 * var(--s)) calc(0.5 * var(--s) * 0.577),
+    repeating-conic-gradient(
+      from 30deg,
+      var(--c1) 0 60deg,
+      var(--c2) 0 120deg,
+      var(--c3) 0 180deg
+    );
+  background-size: var(--s) calc(var(--s) * 0.577);
+}
+
+/* END : FOOTER */
+
+/* start : Home page first hero section */
+.herosection{
+ background-color: #aaa42a;
+ color: white;
+
+}
+.herosection{
+ background-image: url("../imgs/cs8lz04s.png");
+ color: #fff;
+ background-color: black;
+    background-position: center center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.herosection a {
+  color: white;
+  font-weight: 600;
+}
+.qualities-img{
+  width: 200px;
+}
+
+/* End : Home page first hero section */
+
+/* Start : Home page 3rd requirement section */
+
+.requirements-section {
+  width: 100%;
+  height: 100%;
+  --color: rgba(114, 114, 114, 0.3);
+  background-color: #004d80;
+  color: white;
+}
+
+.requirements-section a{
+  color: white;
+}
+
+/* End : Home page 3rd requirement section */
+.aboutsabari2{
+  background-image: url("../imgs/OIP.jpg");
+ color: #fff;
+ background-color: black;
+    background-position: center center;
+    
+    background-repeat:no-repeat;
+    background-size: cover;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.aboutsabari2 a{
+  color: whitesmoke;
+}
+/* Start : Home page 5th Nwesletter section */
+.Home-Newsletter{
+  background-color: #004d80;
+  color: white;
+}
+.Home-Newsletter .form-control{
+  height: 50px;
+  border-color: transparent;
+  border-radius: 20px 0 0 20px;
+}
+.Home-Newsletter .btn{
+  min-height: 50px;
+  border-radius: 0 20px 20px 0;
+  background: #ec2626;
+  color: #fff;
+}
+/* End : Home page 5th Nwesletter section */
+
+.hi1{
+  background-color: #f0f0f0;
+}
+.hi1{
+  background-image: url("../imgs/about\ us\ sabari\ 2.jpg");
+  color: #fff;
+ ;
+     background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.hi1 a{
+  color: white;
+}
+/* End ------------------of home page------------------ */
+
+/* Start ------------------ of About Us------------------ */
+.breadcrumbs-sections{
+  background-color: white;
+}
+.breadcrumb{
+  background-color: white;
+}
+
+
+.breadcrumbs-sections{
+  background-color: white;
+}
+.about-company-section{
+  background-color: #f0f0f0;
+  /* End ------------------ of About Us------------------ */
+}
+.hi3{
+  color: #958c09ca;
+}
+.hi4{
+  color: white;
+  background-color: #34495e;
+}
+
+.hi4{
+  background-image: url("../imgs/hi6.jpg");
+  color: #fff;
+ ;
+     background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+      /* Start ------------------ Contact Us------------------ */  
+       .address p{
+        font-weight: 600;
+       }
+       .address a{
+        color: black
+       }
+       .hhhhs a{
+        color: white
+       }
+      /* End ------------------ Contact Us------------------ */
+
+      /* Start ------------------ Service-architecturadesings------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins" , sans-serif;
+}
+.archd{
+  background-image: url(../imgs/fzbfwpnj.png);
+  background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.ss{
+  background-image: url(../imgs/hi6.jpg);
+  background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.hi10{
+  background-image: url("../imgs/about\ us\ sabari\ 2.jpg");
+  color: #fff;
+ ;
+     background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.hi10 a{
+  color: white;
+}
+
+.hi101{
+  background-image: url("../imgs/233g8ikk.png");
+  color: #fff;
+ ;
+     background-position: center center;
+     
+     background-repeat:no-repeat;
+     background-size: cover;
+     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.hi101 a{
+  color: white;
+}
+
+
+.archd{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.arch{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.asdq{
+  color: rgb(29, 26, 26);
+}
+.ssss{
+  color: #fcd9d9;
+}
+.consyy{
+  color: #e7e7e7ca;
+}
+
+
+
+.reveal{
+  margin: 100px;
+}
+.ss{
+  font-size: 60px;
+  text-align: center;
+  text-transform: uppercase;
+  color: white;
+  
+
+}
+.hiii{
+  font-size: 40px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+section .cards{
+  display: flex;
+}
+section .cards .text-card{
+  margin: 20px;
+  padding: 30px;
+  background-color: rgb(40, 136, 157);
+}
+section .cards .text-card h3{
+  font-size: 30px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.archd{
+  color: #fff;
+  background-color: #1D212B;
+}
+.bs{
+  position: relative;
+  transform: translateY(150px);
+  opacity: 0;
+  transition: all 2s ease;
+}
+.bs.active{
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+
+
+@media (max-width: 900px){
+  .ss{
+    font-size: 40px;
+  }
+
+  section .cards{
+    flex-direction: column;
+  }
+}
+
+
+      /* End ------------------ Service-architecturadesings------------------ */
+
+      /* Start ------------------ Service-About services------------------ */
+
+      
+      
+      /* End ------------------ Service-About services------------------ */
+
+      
+
+
+      /* start : Home page first hero section */
+
+      .btn {
+        --fancy-button-gradient-0: #8d49fd;
+        --fancy-button-gradient-50: #7f56f3;
+        --fancy-button-gradient-100: #5691f3;
+        --fancy-button-inner-shadow-top: rgba(233, 209, 255, 0.2);
+        --fancy-button-inner-shadow-top-lg: rgba(9, 12, 60, 0.1);
+        --fancy-button-inner-shadow-bottom: rgba(137, 222, 246, 0.3);
+        --fancy-button-shine-top: #e9d1ff;
+        --fancy-button-shine-bottom: #adfff9;
+        font-family: 'Poppins';
+        font-weight: 500;
+        font-size: 15px;
+        line-height: 21px;
+        text-shadow: 0px 0.5px 0.5px rgba(0, 0, 0, 0.2);
+        padding: 0;
+        margin: 0;
+        appearance: none;
+        border: none;
+        outline: none;
+        overflow: hidden;
+        position: relative;
+        cursor: pointer;
+        z-index: 1;
+        border-radius: 25px;
+        color: #fff;
+        background-image: linear-gradient(to bottom, var(--fancy-button-gradient-0) 0%, var(--fancy-button-gradient-50) 50%, var(--fancy-button-gradient-100) 100%);
+        box-shadow: 0px 4px 12px rgba(9, 12, 60, 0.15), 0px 2px 8px rgba(9, 12, 60, 0.15), 0px 1px 3px var(--fancy-button-inner-shadow-top-lg), inset 0px 1px 1px var(--fancy-button-inner-shadow-top), inset 0px -1px 3px var(--fancy-button-inner-shadow-bottom);
+      }
+      
+      .btn:before, .btn:after {
+        content: '';
+        position: absolute;
+        border-radius: inherit;
+        will-change: transform;
+      }
+      
+      .btn:before {
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: var(--fancy-button-shine-top);
+        width: 96px;
+        height: 6px;
+        top: -3px;
+        opacity: 0.6;
+        filter: blur(6px);
+        transition: opacity 0.25s;
+      }
+      
+      .btn:after {
+        inset: 0;
+        background-size: cover;
+        z-index: 2;
+        opacity: 0.3;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+      
+      .btn span {
+        display: block;
+        padding: 12px 24px;
+        border-radius: inherit;
+        overflow: hidden;
+        position: relative;
+        background-image: linear-gradient(to bottom, var(--fancy-button-shine-top), transparent 8px);
+        background-position: 0 -6px;
+        background-repeat: no-repeat;
+        z-index: 1;
+      }
+      
+      .btn span:before, .btn span:after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 50%;
+        background-color: var(--fancy-button-shine-bottom);
+        transition: opacity 0.25s, transform 0.25s;
+        will-change: transform;
+      }
+      
+      .btn span:before {
+        width: 92px;
+        height: 8px;
+        bottom: -4px;
+        opacity: 0.75;
+        filter: blur(6px);
+      }
+      
+      .btn span:after {
+        width: 112px;
+        height: 1px;
+        bottom: 0;
+        opacity: 0.9;
+        filter: blur(1px);
+      }
+      
+      .btn:hover span:before {
+        opacity: 0.8;
+      }
+      
+      .btn:hover span:before {
+        transform: translateX(-50%) scale(1.25);
+      }
+      
+      .btn:hover span:after {
+        opacity: 1;
+      }
+     
+
+      /* End : Home page first hero section */
+
+
+      .abtss{
+        position: relative;
+        transform: translateY(150px);
+        opacity: 0;
+        transition: all 2s ease;
+      }
+      .abtss.active{
+        transform: translateY(0px);
+        opacity: 1;
+      }
+
+      .mmmn{
+        position: relative;
+        transform: translateY(150px);
+        opacity: 0;
+        transition: all 2s ease;
+      }
+      .mmmn.active{
+        transform: translateY(0px);
+        opacity: 1;
+      }
+
+
+      .bbcc{
+        position: relative;
+        transform: translateY(150px);
+        opacity: 0;
+        transition: all 2s ease;
+      }
+      .bbcc.active{
+        transform: translateY(0px);
+        opacity: 1;
+      }
+      button {
+  --sunGradient: linear-gradient(
+    60deg,
+    #3d3393 0%,
+    #2b76b9 37%,
+    #2cacd1 65%,
+    #35eb93 100%
+  );
+  --moonGradient: linear-gradient(to top, #cc208e 0%, #6713d2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 140px;
+  height: 60px;
+  color: white;
+  font-size: 1em;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 15px;
+  background-color: transparent;
+  transition: 0.5s;
+  overflow: hidden;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: -15px -15px 500px white;
+  transition: 0.2s;
+}
+
+button:hover span {
+  background: var(--sunGradient);
+}
+
+.state {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+  border-radius: inherit;
+  width: 100%;
+  height: 100%;
+  border: 1px solid white;
+}
+
+#sun {
+  display: none;
+  background-color: #212121;
+  opacity: 0.85;
+}
+
+#moon {
+  background-color: #212121;
+  opacity: 0.85;
+}
+
+button:hover #sun {
+  display: flex;
+}
+
+button:hover #moon {
+  display: none;
+}
+
+button:hover .lightRotation {
+  animation: 1s linear reverse infinite rotation413;
+}
+
+button:hover .lightRotation2 {
+  animation: 2s linear infinite rotation_413;
+}
+
+button:hover .lightRotation3 {
+  animation: 10s linear reverse infinite rotation_413;
+}
+
+button:hover .lightRotation4 {
+  animation: 3s linear infinite rotation_413;
+}
+
+.lightRotation {
+  position: absolute;
+  transition: 0.4s;
+  z-index: -1;
+  width: 60px;
+  height: 500px;
+  transform: rotate(50deg);
+  border-radius: inherit;
+  background: var(--moonGradient);
+}
+
+.lightRotation2 {
+  position: absolute;
+  transition: 0.4s;
+  z-index: -1;
+  width: 75px;
+  height: 500px;
+  transform: rotate(110deg);
+  border-radius: inherit;
+  background: var(--moonGradient);
+}
+
+.lightRotation3 {
+  position: absolute;
+  transition: 0.4s;
+  z-index: -1;
+  width: 40px;
+  height: 260px;
+  border-radius: inherit;
+  background: var(--moonGradient);
+}
+
+.lightRotation4 {
+  position: absolute;
+  transition: 0.4s;
+  z-index: -1;
+  width: 24px;
+  height: 220px;
+  transform: rotate(100deg);
+  border-radius: inherit;
+  background: var(--moonGradient);
+}
+
+@keyframes rotation_413 {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+      
